@@ -1,13 +1,23 @@
 {
-  "date": "17-12-2026",
+  "date": "18-12-2026",
   "rubriques": [
     {
       "titre": "🇧🇯 Bénin",
       "articles": [
         {
-          "titre": "Au Bénin, CARIT'ART défend l'art dans les politiques de santé mentale, de justice et de réinsertion - Institut français",
-          "lien": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNUkRMNlZ0RVpmbVl5RjFVbnRoN3UtMFZnNHl4blpTbEt2bFZ5NEVuaENyREF6YWhrWHRpUE5KQWpWLURPWWpxWi1DXzNPQ0QycTE2TmR5RWhtRHJ1bGhGNHJ3Zmhtd1lxaXpiQXNKUVg0LUdlRm0tcnhadHJ1UDFzQTQwaFBMcUVySDNud044eTVzZXhGVDNmd0NWV2hPWUROR0h5QnZ5eDFGcFZvbEdkNVhMQjM5bm02aVVfaUF3S2lKVjQ?oc=5",
-          "date": "Tue, 15 Dec 2026 08:55:47 GMT"
+          "titre": "\"Une démocratie et un Etat de droit affaiblis au Bénin\" - DW.com",
+          "lien": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOVFdGREhpYzVDSnpsRWpLRFVhSi1qVE5QSl9aczRFcjBJMlo1WVhtYldQN3Fobzk5eVZCVmVhSU04NmVxLUxhYUQzdVBCYndVMFpwelY5Y0lVdDBZeFlrTjNQYWZIejNqV3V5V1J2bFZKcWxiaUdjZkFjZzJadm1VUDZ1VHAtMFhaNzVJ?oc=5",
+          "date": "Thu, 17 Dec 2026 23:14:01 GMT"
+        },
+        {
+          "titre": "Restitutions coloniales : comment rendre le dieu Gou au Bénin ? - Le Club des Juristes",
+          "lien": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQRVFvZ2FlYnVXaVBmajQzc0RhQS1fcmp5MjlfTVk5R1NNdVdjcVhFb0Uyd2JnVkxSNlVvZGxTMUR0OEdRUkZxcmZmQUhaNXNmaG9kN255WVNndEk2QTAxWEt4cGhIWVpWMUxlWDFBMDVwNmhPN2RnT1UwTnBrSHF4OERkeFE5THdKUlZlTUZRb0ZFNVdXVFlGd2pDVDk4Q1JuOUtycTlyWVlxSExY?oc=5",
+          "date": "Mon, 30 Nov 2026 08:00:00 GMT"
+        },
+        {
+          "titre": "Justice pénale au Bénin : le traitement juridique du charlatanisme et de la sorcellerie en débat à Abomey-Calavi - Alwihda Info",
+          "lien": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQaktVencyWXhlZXRiSEtUR1ppd1BBTGhyZTVObXB4OXctb1NTNzBwUGxIOEd0QjVmaGIwZ01fZmY2TVpNbWJOVFRzUzlwRC1iWUZxTWhGT3NNOUxtVm8xWHRjQ2JLbmNXTktKTzhBUG84SmhNamtPWUVWRkVORG5tc0RmaVJEcFZlQ0VCTG1BSEhnRlg5MUhLN1NWWkMtcXFJekE0dE51YTdHX2tlUk5Mc3J4dU84TldWa3RFSWt2QXlBVkJzZUtuV0wyOXBJU1hLbnViR01R?oc=5",
+          "date": "Thu, 17 Dec 2026 15:47:09 GMT"
         },
         {
           "titre": "Bénin : la justice face aux défis de la preuve en matière de sorcellerie - APAnews - Agence de Presse Africaine",
@@ -15,19 +25,9 @@
           "date": "Thu, 17 Dec 2026 08:57:26 GMT"
         },
         {
-          "titre": "\"Une démocratie et un Etat de droit affaiblis au Bénin\" - DW.com",
-          "lien": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOVFdGREhpYzVDSnpsRWpLRFVhSi1qVE5QSl9aczRFcjBJMlo1WVhtYldQN3Fobzk5eVZCVmVhSU04NmVxLUxhYUQzdVBCYndVMFpwelY5Y0lVdDBZeFlrTjNQYWZIejNqV3V5V1J2bFZKcWxiaUdjZkFjZzJadm1VUDZ1VHAtMFhaNzVJ?oc=5",
-          "date": "Thu, 01 Jan 1970 00:00:00 GMT"
-        },
-        {
-          "titre": "Bénin : La justice réfléchit à l'encadrement pénal de la sorcellerie et du charlatanisme - Koaci",
-          "lien": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQZFFQUVE5R1NLaUl6OFZuR2ZVaXNjZUJCQkJqeHc1YlhKaUMxcHV6ZlVsdnBPXzZ0OVNZRlNFeExwdWo4RnNQWl83c2stUlo1Z1Y3anE0ZGNaU3JiWGllOVZBa1VBN3hyUXVJVjM5TlpBcnN4ZU1XOHV6RmRKMnlpcnhYRkYzX1dzS2xYMkVIdGZHb1JwUlg0NGh5c2NMaXZaYS1Pd0dyOUp4SnJHZG5LOEN5MTU3bW9PdVBBNFNaak9RWU1uM1JOOEQzMXdHODcyVkdMMm52cHZVYkh5bGZxRHItMnVlWlZYZHc?oc=5",
-          "date": "Thu, 17 Dec 2026 09:41:00 GMT"
-        },
-        {
-          "titre": "Restitutions coloniales : comment rendre le dieu Gou au Bénin ? - Le Club des Juristes",
-          "lien": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQRVFvZ2FlYnVXaVBmajQzc0RhQS1fcmp5MjlfTVk5R1NNdVdjcVhFb0Uyd2JnVkxSNlVvZGxTMUR0OEdRUkZxcmZmQUhaNXNmaG9kN255WVNndEk2QTAxWEt4cGhIWVpWMUxlWDFBMDVwNmhPN2RnT1UwTnBrSHF4OERkeFE5THdKUlZlTUZRb0ZFNVdXVFlGd2pDVDk4Q1JuOUtycTlyWVlxSExY?oc=5",
-          "date": "Mon, 30 Nov 2026 08:00:00 GMT"
+          "titre": "Retraite au Bénin : comment arrêter l’impôt français sur votre pension, même de fonctionnaire - Hassan KOHEN",
+          "lien": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQNFpjZU1pMWZLb3AzWHpPWG13cjFkR244T29tclBaTjdZY3luX29mU2M3eDJ5X3JhUGFyQURFbWlVWFZBWHI3OXFLQVBzNUFlUG9aR0lsQ0dkT1BoX05qbkNhRTA1cEtQR3ZET1N0UlB0TlUzazNOX09ZTzh3aFk1eFdPTDNzRnlrbTlrOGJKM1M4ajZkTTJ5eg?oc=5",
+          "date": "Thu, 17 Dec 2026 20:53:00 GMT"
         }
       ]
     },
@@ -35,9 +35,9 @@
       "titre": "⚖️ OHADA / CCJA",
       "articles": [
         {
-          "titre": "Formation OHADA sur les entreprises en difficultés - OHADA.com",
-          "lien": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOalQtYnp4MW5PeV9lbUxacXI1ZjhzZHFXekJLaE1DUVd6bi1EUEE1QlRzOUxrY1RDMGRMemRWN1BVanlVWl9DdVhucnI5eGRfTTQ4ZW14U2JMOG5mRHlGLWdNNUtlaXRoWmhRQzF2d3dpeW1TcFVmZ01FVDFxMzJGUWMwTzlidzdmdUpfT19fQVpDYUZBSHJn?oc=5",
-          "date": "Wed, 16 Dec 2026 11:04:35 GMT"
+          "titre": "Compte rendu de la quatrième édition de la Journée du Droit OHADA, 16 décembre 2026 à Paris - OHADA.com",
+          "lien": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQMFdyTXkzczVOSWlQSE9PTFJQWDdBZDVlR0FIME1wM09SbXcydFgyZ2hhSEV5dFlycTEtaTI5eEtCTjBuMjlIdFpVOXJBSjFWV0FWaHVJaTZxRXhwVHVUNVhLWjhnVWV5cWtpU05MeGNVa25aTmFUS1hURGFlcGhLZTNzSmpmdERLMUZka0FaOUNXX3BCZzQ2NjJmaDVpUUduMzRzaDJUWlNhVG5YWjlwWVFmMVBSeVBJLUxyQVBfQndndTBUb01IZWR0RmI?oc=5",
+          "date": "Fri, 18 Dec 2026 10:40:24 GMT"
         },
         {
           "titre": "4e édition de la Journée du droit OHADA, le 16 décembre 2026 à Paris — Actualité OHADA - Juris-Intelligence",
@@ -45,25 +45,35 @@
           "date": "Sat, 12 Dec 2026 08:00:00 GMT"
         },
         {
-          "titre": "Programme 2027 des formations et manifestations de l'ERSUMA - OHADA.com",
-          "lien": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPVDlpWkRLVGlvZWhhUkh2RmdTTVBkQmtxNXJ1UkU0NUEwcDFnRzhZWU5TZnRZOTRfZEZFWGxnLWN4WUp4eWxVVlhheWI5SU5xTkw5c0Y4WEFTb3c0b1h4SnpTV2oyWEl6VmN4ZjVaazZnVS1sbWFYV19LYkxqR3IyRUxIOXFURzRSVGNwZjNCd1dMY1NBbWZPR3BENExDVjRXVWc?oc=5",
-          "date": "Wed, 16 Dec 2026 11:19:35 GMT"
-        },
-        {
-          "titre": "Arbitrage OHADA : signature d'un accord de partenariat entre le Centre d'Arbitrage de la CCJA-OHADA et l'Ordre des Avocats de Guinée — Actualité Guinée - Juris-Intelligence",
-          "lien": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOVXcyWGVzbnZWSnBsUUNZM2tXdTJZNy1VbGVpSy1QVVRDRFVxUXRad2FXNFVLMzZiMGR0akdHRGJSNHloYjhOQ1dLMk1Ec0dONU9EVl9kSDdmOTlMNy1RbGRUNEwxLXdtcmM0VUtiVjlJYXVJem1USHRINjdyclBGb2tDX1pLR2xwWURyWXQzZ2Nkd2xGNUwyaXpMdVVQdGVtRUtPNzhOSVpNMmdZRkJXRmc0SmxsRlBMT0JVV1MxMVlTY1dUbDIxZl9DZWl3Qmdl?oc=5",
-          "date": "Wed, 02 Dec 2026 08:00:00 GMT"
+          "titre": "Parution du numéro 87 du Bulletin ERSUMA de Pratique Professionnelle (BEPP) - OHADA.com",
+          "lien": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQYkNpNDVhYUduLUx4NWpGVmdsZXF4cUZBd3IxQVh4aGJfbmMwU2tOcG0yYTEteUtwYUdXUGdFRWxfbHBlUFJETGZma3FiZW1EdkZYRDYtNzRacVF2d1BjOHhld25fVDJhMFBua2VoYzZqQ2swWGkxSnRyZDBwNUdLRk1JS2N0WjNVVFg1VjFGZVpzaFJzY3l2elFqbWNpb3lCcVFSTFd4elMzUGFtM3NJRUxsU1dSUQ?oc=5",
+          "date": "Tue, 17 Nov 2026 08:00:00 GMT"
         },
         {
           "titre": "La Nuit du droit OHADA à Bordeaux - Le droit OHADA au-delà de ses frontières : perspectives françaises et européennes, 2 octobre 2026 - OHADA.com",
           "lien": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQajQ0UW4zOEZCNC1admIwbFFiV2JzaGI1M1ZDWFIyQzNULVg2V0hkSE5lNDZTenNpS0Nrdm54a29HMFBhU1kyVkQyeUZfcE1IUFVYV2ZKR216S3JrT2QwVW9IbHN0WDhScjVUNnd2RXZZVzNuSk54VGVCTFdFalNXS3hnVjU1ZDg5c1dBRmFTOVg1SlVLZUlkNUQ3cmJqUDZyNUZCTFp5YnRzQkljMGtaNjJPTGk3N1A5anF5ek1uandHT2p6dUlwLVhnREpVVnRoWnVJQkJnT1VIYXVJUGZ3R0tNLTZENWdEa2JnZ19nbV9LQUdXd0tJZmhlY2dnVW8?oc=5",
           "date": "Wed, 23 Sep 2026 07:00:00 GMT"
+        },
+        {
+          "titre": "Université Libre de Bruxelles : Lancement du Pôle OHADA le 22 octobre 2026 - OHADA.com",
+          "lien": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOdW5kZEd5ZkpMVGZYZ1F0eWFVSEFGSmYxWkJYWWlvNVFOc3lNb1hZU3VvVUNldzVVTTd2ZnVBTmtqYXZManlWeWxPYklvdlBLM1Y2anNCUHdVaVBZVG1iRUpFd0pBQVl3SHhxV0phdnM2SzdpbkhEUmdJazFVTUxmTTZsUm5NZG81OTZyNGw1Qk9TYWthZ0tHZFoyb2dMMkZUWUg3ZmhmOXJzTF9nRkxYTnFBczU?oc=5",
+          "date": "Mon, 21 Sep 2026 07:00:00 GMT"
         }
       ]
     },
     {
       "titre": "🌍 UEMOA",
       "articles": [
+        {
+          "titre": "Université de Rennes : Drissa Micoh Sory élevé au grade de docteur (Dr) grâce à sa recherche sur le droit de la concurrence de l'UEMOA - leFaso.net - L'actualité au Burkina Faso",
+          "lien": "https://news.google.com/rss/articles/CBMingFBVV95cUxQTEtMdUtzeVc2Ni1SRHBocHJKc0xZSzVFaTZBR0t6a3RiM0FpbnFsQkgwMkRNazJRMUI2bHQwSER0WFR3c2o4MkEzU2I3SnhXdm4wczlTOFF6N2lsZWljM1BoeXBTclNxQlhaYVU4YXItWkpVMkRzTmozN0N0QS1tc0kwLWg0cDRBUjBEM2lDQU9tSHRkeU9OckpIaHVCZw?oc=5",
+          "date": "Fri, 18 Dec 2026 09:01:00 GMT"
+        },
+        {
+          "titre": "L’UEMOA finalise la mise en place du dispositif d’encadrement juridique de l’activité bancaire dans ses Etats membres - Financial Afrik",
+          "lien": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNanRRbjdoenpaUXFDclFKckRGOUlhT2VKMVc0eFZxdjhfMkZsRXBzMlR3ekk5cDM2UVlzM0h5TFJSQTd2VHQ4OFJ6VUJ4YTNCYm9SQ1VHd3RVUDdXZkUzeU1BQ2RpX2xxY0J5UDYtVjZRZmV6N25qYXVYcklZYnJUTUE3V1BodFF1X1dHcnpXXzd4M1VFTmhqMUhtdzlETGhDTkR5V21VaHQycjBCQTh6TURnQ2JlZE94Qlk3SXEzX3gtWE5tZFFXOWZ3WmVTcEFiRUQ3OHZ0V1pOaTBTY0d0eXZtTFFrSklUVUkzNlp3?oc=5",
+          "date": "Mon, 07 Dec 2026 08:00:00 GMT"
+        },
         {
           "titre": "Le droit au compte dans l’UEMOA : un instrument d’inclusion financière et de protection des usagers - Juris-Intelligence",
           "lien": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPV1ZtczN3T1A3dkROb1d5ODUxY0lXWlFYZW42RElCVnZnX05mSU9CcUlNQVNxV2twMEY3TUowTnRhR21WTTFMLUVKaHBwbXhkaV91eUVKZGt3S0tWOVRuNDFYblRlODJlazdwN2ZiTU5GZnRDN1NYYjdhd0lZSVlfaGlrNzBFanFVTmVZMHRuS1d0NFVxYnlPMF9WNkdIbkJWaHVzemE2Q1BrQUVmVXZRSDFHXzlYdGRmQ3hWbWZ4TktzMU5Ybmk1ZGFqb2lFdFJf?oc=5",
@@ -78,16 +88,6 @@
           "titre": "Séminaire national de sensibilisation et de formation sur le droit communautaire UEMOA : Pour une justice plus proche des citoyens et pleinement adaptée aux réalités socio-culturelles - Le Sahel.org",
           "lien": "https://news.google.com/rss/articles/CBMirwJBVV95cUxNYlkyZ1hmNGlMVkRPRlNsZThpRnBYUGZ4VlU5bFY4UVIybHlVQW95dzhFN0NiaURzNnJuUHZCdXdTY2gyVEtnbUZMUlRvNlZNbjVtUlFNbmFBMnZwUGEwZHU2aXpfRndRNEtGc3dIRjV6ME1hdzNfb3haMzU0b1RxWGpmNEdIcEtxLTh5WS1WSEpmNHFJU2MyNGhveW5KMHNtZDNjc0IzU3RZNHdpbU1kWGdhMm9ZVmFTaDJCYXlnTzJnNlRkTk9hRnZBZlRnUTJVVDVqWHJiUVMwR3RPSGFPWC1WUG5nOS1lYXNrR0FFZUJyTnBvMW1nUlRYYUFVbVltZVJLWGo3MVdQZWgwVHZEdlUyblJyTHdUYV9EaXUzUDdOWDdhSGpvcnRLZ0Y4T00?oc=5",
           "date": "Wed, 25 Nov 2026 08:00:00 GMT"
-        },
-        {
-          "titre": "UEMOA: Que retenir de la rentrée 2026-2027 de la Cour de Justice de l'Union? - Afriquinfos",
-          "lien": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQaFBIQ0ZtMVFiSzhOX3N3TG1PcHB1SnZsOEhVOFFyOHNyaTJ2UnpHRG9ZQXQxZDhCLVg4Q2JCakF3b25sOW9ySWJtM2s4cm1SSHkyVFNLNG5oSEtuMWctWF83aWFabFdlRjQyUkxRYV9wNHF5c3M3VHhTRUlMMm5USlFWVU1DZ0s4U292dk85bE83Sm9oUmZhWmhMU1dvTzg?oc=5",
-          "date": "Mon, 09 Nov 2026 08:00:00 GMT"
-        },
-        {
-          "titre": "Côte d’Ivoire : Les jeunes avocats de l’UEMOA plaident pour une profession mieux protégée - Abidjan.net News",
-          "lien": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOeWJRSDZ3SXRHaVJDc3hUUkVmdU9peF9RSjdneVZMQXlMaFpPcUVPdkFjS042anh6ZUxjUGxKS0h2bEFQLU94VXZ4NEROaFJoQkszdEFzXzVGbnI4LUNqLTFidDhpOXh2bmxxbkwtQ0dNREJGQlRnaHd6UlpqNkhvSzIxYlQ3cUpNNkIxdzJLR1BOQnltMURzcF90RnZFRWhSWlpXdk53Y2lvbHNjUzVDd1pxOXo4Q0tMdjUzUEZoX3JTTm9X?oc=5",
-          "date": "Fri, 27 Nov 2026 11:07:12 GMT"
         }
       ]
     },
@@ -110,14 +110,14 @@
           "date": "Mon, 06 Jul 2026 07:00:00 GMT"
         },
         {
-          "titre": "Migration au Ghana : la Cour de justice de la Cédéao saisie - DW.com",
-          "lien": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOZzBUejFZVGttOW96YWRJZHJUOVRIbWZpVzZnc1MzLUhXVlYydVZOYmVYWnRxMmlLN0xEbmwzTmhoOFllTmlEQndtUEJ1RWFoUlRFRDc1M1NMOW9RbHdoelI5b05RaTVaR294Yl94S2hYTmxwYVpUS1JrSVRobnI2SjRBemdpUTAyclHSAYoBQVVfeXFMTjJyZmlfYTg1bUIxdFJxNkJDYXYtWnNWYUhHZmFpQzlDTFBSLW9GcTRrbWp3Y2RyUzVPV25lQ0E2LU9CUTlYV053UjI4R0xpY04weHpZS3hpMXlxQUl6aHM2Rk9nNkZ3aEVKd0xUbG54dkNoR2FOSUJWMU5BQm1mZVNqSGZQaFJrTmd3?oc=5",
-          "date": "Fri, 03 Jul 2026 07:00:00 GMT"
-        },
-        {
           "titre": "CEDEAO : Bassirou Diomaye Faye en visite à la Cour de justice à Abuja - https://malijet.com/",
           "lien": "https://news.google.com/rss/articles/CBMisgFBVV95cUxObndDVTRXdzdhNDhVZnNKWmIwNmJhX2dTT00tVUduT3FORFlIeDVkZmtJLWY3V0I5TTNDdDJjQWM5aXFFQjM0SEJLVzh5b2hkcU9qWURqWFBFaDUxZjhieWNzMDNEWEpsV1BHNGVTNmpJR1lYZjdkRkZUZXZxTzJjNjlOaTM2ZlhDREowdi1pVkd4SDR4R0JBeXhlbWh0THVId1JLdmUyeGtnSHBOcDNNZ3VB?oc=5",
           "date": "Wed, 07 Oct 2026 07:00:00 GMT"
+        },
+        {
+          "titre": "Migration au Ghana : la Cour de justice de la Cédéao saisie - DW.com",
+          "lien": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOZzBUejFZVGttOW96YWRJZHJUOVRIbWZpVzZnc1MzLUhXVlYydVZOYmVYWnRxMmlLN0xEbmwzTmhoOFllTmlEQndtUEJ1RWFoUlRFRDc1M1NMOW9RbHdoelI5b05RaTVaR294Yl94S2hYTmxwYVpUS1JrSVRobnI2SjRBemdpUTAyclHSAYoBQVVfeXFMTjJyZmlfYTg1bUIxdFJxNkJDYXYtWnNWYUhHZmFpQzlDTFBSLW9GcTRrbWp3Y2RyUzVPV25lQ0E2LU9CUTlYV053UjI4R0xpY04weHpZS3hpMXlxQUl6aHM2Rk9nNkZ3aEVKd0xUbG54dkNoR2FOSUJWMU5BQm1mZVNqSGZQaFJrTmd3?oc=5",
+          "date": "Fri, 03 Jul 2026 07:00:00 GMT"
         }
       ]
     },
@@ -130,6 +130,16 @@
           "date": "Wed, 16 Dec 2026 03:30:00 GMT"
         },
         {
+          "titre": "Compte rendu de la quatrième édition de la Journée du Droit OHADA, 16 décembre 2026 à Paris - OHADA.com",
+          "lien": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQMFdyTXkzczVOSWlQSE9PTFJQWDdBZDVlR0FIME1wM09SbXcydFgyZ2hhSEV5dFlycTEtaTI5eEtCTjBuMjlIdFpVOXJBSjFWV0FWaHVJaTZxRXhwVHVUNVhLWjhnVWV5cWtpU05MeGNVa25aTmFUS1hURGFlcGhLZTNzSmpmdERLMUZka0FaOUNXX3BCZzQ2NjJmaDVpUUduMzRzaDJUWlNhVG5YWjlwWVFmMVBSeVBJLUxyQVBfQndndTBUb01IZWR0RmI?oc=5",
+          "date": "Fri, 18 Dec 2026 10:40:24 GMT"
+        },
+        {
+          "titre": "Kate Kallot, la Française passée par Nvidia qui crée une IA en Afrique « rivalisant avec les meilleures du monde » - Le Point",
+          "lien": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQdDJUdDNjOS15ZGZuUnJBVmZWaGNjdWRRREZhV0k5ZW1VRm5WcGJWcXFfdFoyX0FBU1RfRkgyZDRJQ2N1TW1BYTVyNVVyU2d0UnF6cFJfeUwtblNVdzdHQjZZZXpKU1VpT3dVVVVVZDJZXy0tWVppcTdwX25UelppSmIxd2VnMTh6bHRRNEt0d1cyQXU4REtoeGxHci1zSG9ieFF3UE42Rlh3c1dlX01ZNjNPeG00cjNYRTRjdGN0Szg4S21fczlYQ203dTZKbk51cE53RFZIVEZZUGdKRlFDa0R3YTBXZkw2aFo1T0t6c1dqYkpMYWc?oc=5",
+          "date": "Sat, 28 Nov 2026 08:00:00 GMT"
+        },
+        {
           "titre": "Journaux officiels : Djibouti appelle l'Afrique à reprendre la main sur sa mémoire juridique face à l'IA - 'Agence Djiboutienne d'Information",
           "lien": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9ZYmFKWmZNVXJzTWZrWUpuT25FblJWQ2JvY1lYZlpaYzc3ZmRwa0VwZmFwOV9BQWdKOU1WcUFybjJIOTQwM1MzZA?oc=5",
           "date": "Wed, 16 Dec 2026 20:19:31 GMT"
@@ -138,16 +148,6 @@
           "titre": "Intelligence artificielle et entrepreneuriat . Christian Jekinnou, président d'Afric'innov : \"C'est important d'avoir le recul et le jugement humain\" - africaradio.com",
           "lien": "https://news.google.com/rss/articles/CBMilgJBVV95cUxOX2FEVm1UV1hyTlNWbURmZUxHTk9oSElvOTBTMTRhLWpOc2ZXeWhuZVM4OFY5dk8yWmdmWE9ZLWhwM2Z6a2VRYUFpcXVwcUhPZXlteEs5eVh3c2I0bDhRaVNFVjBpYXM3aEdCeGg0NkFSeW5zWnFGcFEyaVg0Mkh3Y3dLcFBnZWotVVFnWnpEWW1BaG10MVVWcEpHYXhvX3dfNXQySWFLcE1hT2l2eHpGSEpOdWQ2SGZiR0VVOUdhTjNITl9aLWhiSTF4TXpUVTlKT0FjZFhxSkU4X3dQSlR2c25uTXVmWnp6ZUt3a3lUWGNXb0RsSGhuMEtFMTFUbGd1d2dpT0dsTnRmUG5xSlJiNnppb3k3dw?oc=5",
           "date": "Fri, 11 Dec 2026 06:55:00 GMT"
-        },
-        {
-          "titre": "Kate Kallot, la Française passée par Nvidia qui crée une IA en Afrique « rivalisant avec les meilleures du monde » - Le Point",
-          "lien": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQdDJUdDNjOS15ZGZuUnJBVmZWaGNjdWRRREZhV0k5ZW1VRm5WcGJWcXFfdFoyX0FBU1RfRkgyZDRJQ2N1TW1BYTVyNVVyU2d0UnF6cFJfeUwtblNVdzdHQjZZZXpKU1VpT3dVVVVVZDJZXy0tWVppcTdwX25UelppSmIxd2VnMTh6bHRRNEt0d1cyQXU4REtoeGxHci1zSG9ieFF3UE42Rlh3c1dlX01ZNjNPeG00cjNYRTRjdGN0Szg4S21fczlYQ203dTZKbk51cE53RFZIVEZZUGdKRlFDa0R3YTBXZkw2aFo1T0t6c1dqYkpMYWc?oc=5",
-          "date": "Sat, 28 Nov 2026 08:00:00 GMT"
-        },
-        {
-          "titre": "Plaidoyer pour une meilleure coordination africaine - Le Quotidien d'Oran",
-          "lien": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOU1RvTWFtNkR0U3FmOUJNSFBqYzVybVc4NmUzYnQwaDJhbmlncXJGTDVNVHIyd2Z2OUtSb2JpWlZudmd1WnBvUmhkX3lwTXJRSGh3SWtfVGFTRDRLYjItLXA3SEhpRU5YZ01oWUlPRVF2VVJlWGlFLXc5cjFvMUZKRVBCbVhvMVYzSWoyZDVWS0FSN1E?oc=5",
-          "date": "Wed, 16 Dec 2026 09:00:00 GMT"
         }
       ]
     },
@@ -170,14 +170,14 @@
           "date": "Fri, 16 Oct 2026 07:00:00 GMT"
         },
         {
-          "titre": "Burkina Faso/Mali/Niger. Le retrait du Statut de Rome consacre l’impunité et menace de priver les victimes de crimes de guerre de justice et de réparations - Amnesty International",
-          "lien": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1wdUFvU0NTNTNiSGJGQTJjLWtMNS15d3pNUmowaEJFVmt6ZFFFWE9uZEhZbUhMcE9oX0hvZ0w0TF8zRlZZWEdPMWZtd0ZQbHNUNDQyYzZRRzIyalltYlo4NGhwUTBrNHZ5eHpCZWlnRHJoSjJk?oc=5",
-          "date": "Thu, 02 Jul 2026 07:00:00 GMT"
-        },
-        {
           "titre": "Afrique de l'Ouest : le droit international impose une gestion conjointe des petits pélagiques, selon un expert - pressafrik.com",
           "lien": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOVXJ0b2d4VF9vUlRwc3FrOEE2M1ozSWNjZDF3b1BTWmF4Q3l2Z0xKRU1BU0x3LWtzZmlJSktNMGpjV29PME9QLVA5NWJRUnktZmVPSVZONGphTHBobFF6dGQ4dWJJVVkwOURMMkpYR3FyMDdQalhXR0FBeDkyd3AxcXpIYTRrNGhjeWRQcVBPNlREQ19xQl9yMmZkZG9xZVYzUVF5SlpDUmIwYTJxS3V0WkpnZXhUdkk4VTROOEs0MHlUbVJaV19jekJ5amgwT3ZKWFBGcFROVmlqV0VFdHl4bEl3?oc=5",
           "date": "Sun, 18 Oct 2026 07:00:00 GMT"
+        },
+        {
+          "titre": "Burkina Faso/Mali/Niger. Le retrait du Statut de Rome consacre l’impunité et menace de priver les victimes de crimes de guerre de justice et de réparations - Amnesty International",
+          "lien": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1wdUFvU0NTNTNiSGJGQTJjLWtMNS15d3pNUmowaEJFVmt6ZFFFWE9uZEhZbUhMcE9oX0hvZ0w0TF8zRlZZWEdPMWZtd0ZQbHNUNDQyYzZRRzIyalltYlo4NGhwUTBrNHZ5eHpCZWlnRHJoSjJk?oc=5",
+          "date": "Thu, 02 Jul 2026 07:00:00 GMT"
         }
       ]
     }
